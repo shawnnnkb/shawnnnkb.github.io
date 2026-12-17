@@ -26,12 +26,15 @@ My research interests include 3D Reasoning and Neural Decoding, with VLMs. Recen
 - Currently exploring the integration of VLA models with brain signals for robotic manipulation.
   
 # 🔥 News
-- Six paper submitted to ICLR (first author x2, corresponding author x2, co-first-author x1).
+- Six paper submitted to ICML (first author x1).
 - One paper submitted to TII (first author x1).
+- Two paper submitted to TMM (corresponding author x1, co-first author x1).
+- One paper submitted to TIP (corresponding author x1).
 - One paper submitted to TPAMI (co-first-author x1, major revison).
 - One paper submitted to TVT (corresponding author x1, minor revison).
 - One paper submitted to PR (corresponding author x1).
-- One paper submitted to TMM (corresponding author x1).
+
+- Two paper accepted by ICLR (corresponding author x1, first-author x1).
 - Two paper accepted by RAL (corresponding author x1, co-first-author x1).
 - 
 
