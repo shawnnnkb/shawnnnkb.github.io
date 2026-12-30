@@ -30,12 +30,12 @@ My research interests include 3D Reasoning and Neural Decoding, with VLMs. Recen
 - **GeoShare** submitted to **INFFUS** (first author).
 - **GIAFusion** submitted to **TMM** (corresponding author).
 - **AMIAS** and **RCVLA** submitted to **TMM** (co-first author on both papers).
-- **InfraOcc** submitted to **TPAMI** (co-first author).
+- **InfraOcc** submitted to **TPAMI** (co-first author, listed second, and corresponding author).
 - **HPTNet** submitted to **TVT** (corresponding author).
 - **SAPFlow** submitted to **PR** (corresponding author).
 
 - **SGDet3D++** accepted at **ICLR 2027** (first author).
-- **InfraOcc** accepted at **ICLR 2027** (first author).
+- **InfraOcc** accepted at **ICLR 2027** (co-first author, listed second, and corresponding author).
 
 # 📖 Educations
 - *2026.06 - present*, National Key Laboratory of Brain-Machine Intelligence, Zhejiang University, Hangzhou. 
@@ -146,7 +146,7 @@ Xingkai Jin, Guangxian Xu, Fei Ma, and ***<u>Xiaokai Bai</u>***<sup>&#8224;</sup
   <div class='paper-box-text' markdown="1">
 "InfraOcc: An Infrastructure Occupancy Benchmark with Static-to-Dynamic Reasoning", *International Conference on Learning Representations (ICLR)*, 2027 (accepted). [[Paper]](https://arxiv.org/abs/2608.30657) [![](https://img.shields.io/github/stars/yanglei18/InfraOcc?style=social&label=Code+Stars)](https://github.com/yanglei18/InfraOcc) <a href='https://scholar.google.com/citations?view_op=view_citation&user=KMXilhkAAAAJ&citation_for_view=KMXilhkAAAAJ:qxL8FJ1GzNcC'><img src="https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/shawnnnkb/shawnnnkb.github.io/google-scholar-stats/gs_data.json&query=$.publications.KMXilhkAAAAJ:qxL8FJ1GzNcC.num_citations&logo=Google%20Scholar&label=citations&color=9cf&labelColor=f6f6f6&style=flat" alt="Citations"></a>
 
-Lei Yang<sup>&#42;</sup>, ***<u>Xiaokai Bai</u>***<sup>&#42;</sup>, Boqi Li<sup>&#8224;</sup>, Chunmian Lin, Li Wang<sup>&#8224;</sup>, Ziying Song, Jiahuan Zhang, Enhui Ma, Haibao Yu, Jiaqi Ma, and Kaicheng Yu<sup>&#8224;</sup>. (co-first author)
+Lei Yang<sup>&#42;</sup>, ***<u>Xiaokai Bai</u>***<sup>&#42;&#8224;</sup>, Boqi Li<sup>&#8224;</sup>, Chunmian Lin, Li Wang<sup>&#8224;</sup>, Ziying Song, Jiahuan Zhang, Enhui Ma, Haibao Yu, Jiaqi Ma, and Kaicheng Yu<sup>&#8224;</sup>. (co-first author, listed second, and corresponding author)
   </div>
 </div>
 
