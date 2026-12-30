@@ -295,8 +295,8 @@ Lianqing Zheng, Jianan Liu, Runwei Guan, Long Yang, Shouyi Lu, Yuanzhe Li, ***<u
 
 
 # ✅ Services
-- *Reviewer of CVPR, ECCV, AAAI, ACMMM, ICRA, IROS, ITSC, IV*
-- *Reviewer of TCSVT, PR, IOTJ, TGRS, KBS, RAL, SensorsJ*
+- *Reviewer of CVPR, ICLR, NIPS, ECCV, AAAI, ACMMM, ICRA, IROS, ITSC, IV*
+- *Reviewer of TPAMI, TVT, TCSVT, TGRS, INFFUS, ESWA, PR, IOTJ, KBS, RAL, SensorsJ*
 
 # 🎖 Honors and Awards
 - *2024-2025*, Five-Good Graduate Student (top 1%)
