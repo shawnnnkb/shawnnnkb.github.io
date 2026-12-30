@@ -74,9 +74,9 @@ Songkai Wang<sup>&#42;</sup>, ***<u>Xiaokai Bai</u>***<sup>&#42;&#8224;</sup>, L
     </div>
   </div>
   <div class='paper-box-text' markdown="1">
-"FFBL-Coop: Association-Decoupled Cooperative 3D Multi-Object Tracking", *arXiv*, 2026. [[Paper]](https://arxiv.org/abs/2610.01750) <a href='https://scholar.google.com/citations?view_op=view_citation&user=KMXilhkAAAAJ&citation_for_view=KMXilhkAAAAJ:QIV2ME_5wuYC'><img src="https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/shawnnnkb/shawnnnkb.github.io/google-scholar-stats/gs_data.json&query=$.publications.KMXilhkAAAAJ:QIV2ME_5wuYC.num_citations&logo=Google%20Scholar&label=citations&color=9cf&labelColor=f6f6f6&style=flat" alt="Citations"></a>
+"FFBL-Coop: Association-Decoupled Fusion for Cooperative 3D Multi-Object Tracking", *arXiv*, 2026. [[Paper]](https://arxiv.org/abs/2610.01750) <a href='https://scholar.google.com/citations?view_op=view_citation&user=KMXilhkAAAAJ&citation_for_view=KMXilhkAAAAJ:QIV2ME_5wuYC'><img src="https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/shawnnnkb/shawnnnkb.github.io/google-scholar-stats/gs_data.json&query=$.publications.KMXilhkAAAAJ:QIV2ME_5wuYC.num_citations&logo=Google%20Scholar&label=citations&color=9cf&labelColor=f6f6f6&style=flat" alt="Citations"></a>
 
-Haoxin Wu, ***<u>Xiaokai Bai</u>***<sup>&#8224;</sup>. (corresponding author)
+Haoxin Wu<sup>&#42;</sup>, ***<u>Xiaokai Bai</u>***<sup>&#42;&#8224;</sup>, Jiayi Li, Xingkai Jin, Jiaxuan Chen, Runwei Guan, Xiaoqin Zhang, and Hui Xiong. (co-first author, corresponding author)
   </div>
 </div>
 
